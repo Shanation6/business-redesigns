@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "vernyedruzya",
+    "name": "Верные друзья",
+    "category": "Ветеринарная клиника · Тула",
+    "original": "https://vetklinikatula.ru/"
+  },
+  {
+    "slug": "artis",
+    "name": "Артис",
+    "category": "Типография · Ижевск",
+    "original": "https://artis18.com/"
+  },
+  {
+    "slug": "virazh",
+    "name": "Вираж",
+    "category": "Автошкола · Пермь",
+    "original": "https://autoschool-virazh.ru/"
+  },
+  {
+    "slug": "zolushka",
+    "name": "Золушка",
+    "category": "Клининг · Ярославль",
+    "original": "https://zolushka-yar.ru/"
+  },
+  {
+    "slug": "tourist",
+    "name": "Турист",
+    "category": "Гостиничный комплекс · Иваново",
+    "original": "https://www.tourist37.ru/"
+  },
+  {
+    "slug": "vetcentr",
+    "name": "Тульский ветцентр",
+    "category": "Ветеринарная медицина · Тула",
+    "original": "https://tula-vetcentr.ru/"
+  },
+  {
+    "slug": "troya",
+    "name": "Троя",
+    "category": "Отель · Кострома",
+    "original": "https://troyhotel.ru/"
+  }
+]

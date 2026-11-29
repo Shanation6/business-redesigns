@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Делюкс (1 двуспальная кровать)",
+    "image": "room-1.webp",
+    "capacity": 3,
+    "area": "30 м²",
+    "category": "premium",
+    "description": "Площадь номера 30 м². Количество гостей: 1-3 Подробнее",
+    "href": "https://www.tourist37.ru/rooms/delyuks-1-dvuspalnaya-krovat/",
+    "booking": "https://www.tourist37.ru/booking/?room-type=221428"
+  },
+  {
+    "name": "Делюкс (2 кровати)",
+    "image": "room-2.webp",
+    "capacity": 3,
+    "area": "30 м²",
+    "category": "premium",
+    "description": "Площадь номера 30 м². Количество гостей: 1-3 Подробнее",
+    "href": "https://www.tourist37.ru/rooms/delyuks-1-dvuspalnaya-krovat/",
+    "booking": "https://www.tourist37.ru/booking/?room-type=221436"
+  },
+  {
+    "name": "Супериор",
+    "image": "room-3.webp",
+    "capacity": 3,
+    "area": "35 м²",
+    "category": "premium",
+    "description": "Площадь номера 35 м². Количество гостей: 1-3 Подробнее",
+    "href": "https://www.tourist37.ru/rooms/lyuks/",
+    "booking": "https://www.tourist37.ru/booking/?room-type=42423"
+  },
+  {
+    "name": "Бизнес (1 двуспальная кровать)",
+    "image": "room-4.webp",
+    "capacity": 2,
+    "area": "17 м²",
+    "category": "standard",
+    "description": "Площадь номера 17 м². Количество гостей: 1-2 Подробнее",
+    "href": "https://www.tourist37.ru/rooms/biznes-1-dvuspalnaya-krovat/",
+    "booking": "https://www.tourist37.ru/booking/?room-type=42422"
+  },
+  {
+    "name": "Бизнес (2 односпальные кровати)",
+    "image": "room-5.webp",
+    "capacity": 2,
+    "area": "17 м²",
+    "category": "standard",
+    "description": "Площадь номера 17 м². Количество гостей: 1-2 Подробнее",
+    "href": "https://www.tourist37.ru/rooms/biznes-2-odnospalnye-krovati/",
+    "booking": "https://www.tourist37.ru/booking/?room-type=118129"
+  },
+  {
+    "name": "Стандарт улучшенный (1 двуспальная кровать)",
+    "image": "room-6.webp",
+    "capacity": 2,
+    "area": "18 м²",
+    "category": "standard",
+    "description": "Площадь номера 18 м². Количество гостей: 1-2 Подробнее",
+    "href": "https://www.tourist37.ru/rooms/standart-uluchshennyy-1-dvuspalnaya-krovat/",
+    "booking": "https://www.tourist37.ru/booking/?room-type=231745"
+  },
+  {
+    "name": "Стандарт (1 двуспальная кровать)",
+    "image": "room-7.webp",
+    "capacity": 2,
+    "area": "16-20 м²",
+    "category": "standard",
+    "description": "Площадь номеров 16-20 м². Количество гостей: 1-2 Подробнее",
+    "href": "https://www.tourist37.ru/rooms/standart-1-dvuspalnaya-krovat/",
+    "booking": "https://www.tourist37.ru/booking/?room-type=42421"
+  },
+  {
+    "name": "Стандарт (2 односпальные кровати)",
+    "image": "room-8.webp",
+    "capacity": 2,
+    "area": "16-20 м²",
+    "category": "standard",
+    "description": "Площадь номера16-20 м². Количество гостей: 1-2 Подробнее",
+    "href": "https://www.tourist37.ru/rooms/standart-2-odnospalnye-krovati/",
+    "booking": "https://www.tourist37.ru/booking/?room-type=43215"
+  }
+]

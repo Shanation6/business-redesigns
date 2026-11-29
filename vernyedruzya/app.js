@@ -1,0 +1,6 @@
+const menu=document.querySelector('.menu'),nav=document.querySelector('#nav');
+menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open)});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.focus()}});
+document.querySelectorAll('[data-service]').forEach(button=>button.addEventListener('click',()=>{document.querySelector('#reason').value=button.dataset.service;document.querySelector('#visit').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});document.querySelector('#reason').focus({preventScroll:true})}));
+document.querySelector('#visit-form').addEventListener('submit',e=>{e.preventDefault();const pet=document.querySelector('#pet').value,reason=document.querySelector('#reason').value,plan=document.querySelector('#plan');plan.hidden=false;plan.textContent=`Питомец: ${pet}. Вопрос: ${reason}. При звонке уточните время приёма, стоимость и нужна ли подготовка. Визит не забронирован: позвоните в клинику для подтверждения.`});
