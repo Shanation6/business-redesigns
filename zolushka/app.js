@@ -9,5 +9,4 @@ form.addEventListener('input',update);form.addEventListener('change',update);
 document.querySelectorAll('[data-service]').forEach(link=>link.addEventListener('click',()=>{service.value=link.dataset.service;update();}));
 form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;const text=`Интересует уборка: ${service.selectedOptions[0].textContent}.\nПлощадь: ${area.value} м².\nОриентир по прайсу: ${price.textContent}.\nПрошу уточнить состав работ, окончательную стоимость и доступную дату.\nЗапрос подготовлен в демонстрационной версии сайта.`;document.querySelector('#request-text').textContent=text;document.querySelector('#email-request').href='mailto:info@zolushka-yar.ru?subject='+encodeURIComponent('Уточнение стоимости уборки')+'&body='+encodeURIComponent(text);form.hidden=true;request.hidden=false;request.focus();});
 document.querySelector('#edit-request').addEventListener('click',()=>{request.hidden=true;form.hidden=false;service.focus();});
-document.querySelector('#compare').addEventListener('input',e=>document.querySelector('.comparison').style.setProperty('--position',e.target.value+'%'));
 update();
