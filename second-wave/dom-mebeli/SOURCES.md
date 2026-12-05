@@ -7,4 +7,4 @@
 
 Демонстрация отделяет заказ мебели от покупки деталей, предлагает подготовку к первому разговору и сохраняет доступ к исходному каталогу. Цены, наличие и правила доставки не скопированы без проверки. Никакой передачи данных без действия посетителя; ссылка открывает локальный черновик письма.
 
-Фотографии взяты из разделов [угловых](https://dom-mebeli-furnitura159.ru/index.php/ochishchenie/category/view/325) и [прямых кухонь](https://dom-mebeli-furnitura159.ru/index.php/ochishchenie/category/view/326). Оригиналы в `components/com_jshopping/files/img_products/`: `full_107.jpg`, `full_16.jpg`, `full_55.jpg`. В этой версии нет конструктора и форм.
+Фотографии каталога взяты из разделов [угловых](https://dom-mebeli-furnitura159.ru/index.php/ochishchenie/category/view/325) и [прямых кухонь](https://dom-mebeli-furnitura159.ru/index.php/ochishchenie/category/view/326). Оригиналы в `components/com_jshopping/files/img_products/`: `full_16.jpg`, `full_55.jpg`. Обложка `assets/kitchen-editorial.webp` создана как иллюстрация и не выдаётся за работу салона. В этой версии нет конструктора и форм.
