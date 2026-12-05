@@ -7,7 +7,6 @@
   <meta name="description" content="Неофициальная демонстрация обновлённой страницы московской мастерской реставрации книг и документов Bookrestor.">
   <title>Bookrestor — реставрация книг | Концепт</title>
   <link rel="stylesheet" href="style.css">
-  <script src="app.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
@@ -20,29 +19,26 @@
     </div>
   </header>
   <main id="main">
-    <section class="folio" aria-labelledby="title">
-      <div class="layout folio-heading">
+    <section class="book-cover" aria-labelledby="title">
+      <div class="layout book-heading">
+        <p class="eyebrow">Реставрационная мастерская · Москва</p>
         <h1 id="title">Реставрация книг<br>и документов</h1>
-        <a class="button" href="#assessment">Что отправить для оценки</a>
+        <p class="book-intro">Сохраняем страницы, восстанавливаем переплёты.</p>
+        <a class="button" href="#assessment">Получить оценку</a>
       </div>
-      <div class="layout folio-body" id="work">
-        <div class="folio-notes">
-          <p class="eyebrow">Работа из архива мастерской</p>
-          <h2>«Земля и люди»</h2>
-          <p>Один том на разных этапах реставрации. Ракурсы отличаются, поэтому фотографии можно смотреть отдельно или рядом, без наложения.</p>
-          <div class="folio-controls" role="group" aria-label="Вид экземпляра" hidden>
-            <button aria-pressed="false" type="button" data-view="before">До работы</button>
-            <button aria-pressed="false" type="button" data-view="after">Переплёт после</button>
-            <button aria-pressed="false" type="button" data-view="inside">Разворот</button>
-            <button aria-pressed="true" type="button" data-view="compare">Рядом</button>
-          </div>
-          <a class="text-link" href="https://bookrestor.com/portfolio/zemlya-i-lyudi">Полный фотоотчёт мастерской</a>
-        </div>
-        <div class="folio-photos" data-mode="compare">
-          <figure data-shot="before"><img src="assets/before.webp" width="750" height="1000" alt="Переплёт до реставрации на рабочем коврике"><figcaption>Переплёт до работы</figcaption></figure>
-          <figure data-shot="after"><img src="assets/after.webp" width="750" height="1000" alt="Переплёт восстановленного тома"><figcaption>Переплёт после работы</figcaption></figure>
-          <figure data-shot="inside" hidden><img src="assets/binding.webp" width="800" height="600" loading="lazy" alt="Раскрытый том после реставрации"><figcaption>Разворот восстановленной книги</figcaption></figure>
-        </div>
+      <figure class="layout book-hero">
+        <img src="assets/binding.webp" alt="Раскрытый том «Земля и люди» после реставрации" width="1000" height="750" fetchpriority="high">
+        <figcaption>Разворот «Земли и людей» после реставрации</figcaption>
+      </figure>
+    </section>
+    <section class="case layout" id="work" aria-labelledby="case-title">
+      <div class="case-intro">
+        <div><p class="eyebrow">Из портфолио</p><h2 id="case-title">«Земля и люди»</h2></div>
+        <a href="https://bookrestor.com/portfolio/zemlya-i-lyudi">Полный фотоотчёт мастерской</a>
+      </div>
+      <div class="case-pair">
+        <figure><img src="assets/before.webp" width="750" height="1000" loading="lazy" alt="Изношенный переплёт на рабочем коврике"><figcaption>До реставрации</figcaption></figure>
+        <figure><img src="assets/after.webp" width="750" height="1000" loading="lazy" alt="Переплёт восстановленного тома"><figcaption>После реставрации</figcaption></figure>
       </div>
     </section>
 
@@ -63,7 +59,7 @@
           <a class="button" href="mailto:bookrestor@mail.ru?subject=%D0%9E%D1%86%D0%B5%D0%BD%D0%BA%D0%B0%20%D1%80%D0%B5%D1%81%D1%82%D0%B0%D0%B2%D1%80%D0%B0%D1%86%D0%B8%D0%B8">Открыть письмо мастеру <span aria-hidden="true">↗</span></a>
           <p class="hint">Откроется ваша почтовая программа. С этой страницы ничего не отправляется.</p>
         </div>
-        <figure><img src="assets/binding.webp" width="1000" height="750" loading="lazy" alt="Раскрытый том «Земля и люди» после реставрации"><figcaption>«Земля и люди» после реставрации</figcaption></figure>
+        <p class="assessment-aside">Сфотографируйте изделие целиком и повреждения крупным планом. Так мастер сможет понять, с чем предстоит работать.</p>
       </div>
     </section>
 

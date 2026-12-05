@@ -6,53 +6,34 @@
   <meta name="robots" content="noindex,nofollow">
   <title>Дом Мебели и Фурнитуры · Пермь | Демо</title>
   <link rel="stylesheet" href="style.css">
-  <script src="app.js" defer></script>
 </head>
 <body>
   <div class="demo">Неофициальное демо редизайна <a href="https://dom-mebeli-furnitura159.ru/">Оригинальный сайт</a></div>
   <header class="wrap">
     <a class="brand" href="#">Дом Мебели<br><span>и Фурнитуры</span></a>
-    <nav aria-label="Основное меню"><a href="#catalog">Каталог</a><a href="#brief">Подбор</a><a href="#contacts">Контакты</a></nav>
+    <nav aria-label="Основное меню"><a href="#catalog">Каталог</a><a href="#brief">Как заказать</a><a href="#contacts">Контакты</a></nav>
     <a class="phone" href="tel:+79523319897">+7 952 331-98-97</a>
   </header>
   <main>
-    <section class="workbench" id="brief" aria-labelledby="workbench-title">
-      <div class="wrap">
-        <div class="workbench-intro">
-          <div><p class="eyebrow">Мебель на заказ · Пермь</p><h1 id="workbench-title">Примерьте мебель<br>к своим <em>размерам.</em></h1></div>
-          <p class="lead">Кухни и корпусная мебель от дизайн-проекта до монтажа. Попробуйте эскиз и соберите размеры для разговора с салоном.</p>
-        </div>
-        <div class="drafting">
-          <div class="drawing" data-kind="corner">
-            <div class="drawing-head"><span>Эскиз</span><span id="drawing-name">Угловая кухня</span></div>
-            <div class="drawing-plane" aria-hidden="true">
-              <div class="structure"><div class="module"></div><div class="module"></div><div class="module"></div><div class="return-wing"></div></div>
-            </div>
-            <div class="measurement" aria-hidden="true"><span id="dimension">260 см</span></div>
-            <p class="drawing-note">Условная схема, не проект. Пропорции и комплектацию уточняет салон.</p>
-          </div>
-          <div class="brief-panel">
-            <label for="project">Что хотите заказать?</label>
-            <select id="project"><option>Угловая кухня</option><option>Прямая кухня</option><option>Шкаф-купе</option><option>Прихожая</option></select>
-            <div class="width-label"><label for="span">Ширина по основной стене</label><output id="width-value" for="span">260 см</output></div>
-            <input id="span" type="range" min="120" max="480" step="5" value="260">
-            <div class="limits" aria-hidden="true"><span>120 см</span><span>480 см</span></div>
-            <h3>Подготовьте к разговору</h3>
-            <p id="details" aria-live="polite">Длину обеих стен, высоту потолка, расположение воды и список техники.</p>
-            <a id="email" class="button" href="mailto:dom_mebeli159@mail.ru">Открыть черновик письма</a>
-            <p class="small">Демо ничего не отправляет. Приложить фото можно в своей почте.</p>
-          </div>
-        </div>
+    <section class="cover wrap" aria-labelledby="title">
+      <div class="cover-copy">
+        <p class="eyebrow">Мебель на заказ · Пермь</p>
+        <h1 id="title">Кухни и мебель <em>на заказ</em></h1>
+        <p class="lead">Кухни, шкафы и прихожие по вашим размерам. От дизайн-проекта до монтажа.</p>
+        <div class="cover-actions"><a class="button" href="#catalog">Смотреть каталог</a><a href="#brief">Обсудить проект</a></div>
       </div>
+      <figure class="cover-photo">
+        <img src="assets/oak-kitchen.webp" alt="Кухня с синими верхними и деревянными нижними фасадами" width="1200" height="1200" fetchpriority="high">
+        <figcaption>Кухня с синими фасадами и деревом <span>Из каталога салона</span></figcaption>
+      </figure>
     </section>
     <section class="wrap section" id="catalog">
-      <p class="eyebrow">Мебель по размерам</p>
-      <h2>Начните с нужной комнаты.</h2>
+      <h2>Кухни и мебель на заказ</h2>
       <div class="collection">
-        <article><img src="assets/corner.webp" alt="Угловая кухня" loading="lazy" width="233" height="233"><div><h3>Угловые кухни</h3><p>Когда нужно задействовать две стены.</p><a href="#brief" data-project="Угловая кухня">Обсудить проект</a></div></article>
-        <article><img src="assets/straight.webp" alt="Прямая кухня" loading="lazy" width="233" height="233"><div><h3>Прямые кухни</h3><p>Вся рабочая зона по одной стене.</p><a href="#brief" data-project="Прямая кухня">Обсудить проект</a></div></article>
-        <article><img src="assets/wardrobe.webp" alt="Шкаф-купе" loading="lazy" width="233" height="233"><div><h3>Шкафы-купе</h3><p>Хранение с раздвижными фасадами.</p><a href="#brief" data-project="Шкаф-купе">Обсудить проект</a></div></article>
-        <article><img src="assets/hall.webp" alt="Мебель для прихожей" loading="lazy" width="233" height="400"><div><h3>Прихожие</h3><p>Место для обуви и верхней одежды.</p><a href="#brief" data-project="Прихожая">Обсудить проект</a></div></article>
+        <article><img src="assets/corner-kitchen.webp" alt="Угловая кухня" loading="lazy" width="1200" height="1200"><div><h3>Угловые кухни</h3><p>Когда нужно задействовать две стены.</p><a href="#brief">Обсудить проект</a></div></article>
+        <article><img src="assets/straight-kitchen.webp" alt="Прямая кухня" loading="lazy" width="1200" height="1200"><div><h3>Прямые кухни</h3><p>Вся рабочая зона по одной стене.</p><a href="#brief">Обсудить проект</a></div></article>
+        <article><img src="assets/wardrobe.webp" alt="Шкаф-купе" loading="lazy" width="233" height="233"><div><h3>Шкафы-купе</h3><p>Хранение с раздвижными фасадами.</p><a href="#brief">Обсудить проект</a></div></article>
+        <article><img src="assets/hall.webp" alt="Мебель для прихожей" loading="lazy" width="233" height="400"><div><h3>Прихожие</h3><p>Место для обуви и верхней одежды.</p><a href="#brief">Обсудить проект</a></div></article>
       </div>
       <a class="more" href="https://dom-mebeli-furnitura159.ru/index.php/ochishchenie/mebell">Все категории мебели на официальном сайте</a>
     </section>
@@ -61,6 +42,10 @@
         <div><p class="eyebrow">Комплектующие</p><h2>Нужна только деталь?</h2><p class="lead">Петли, ручки, направляющие, опоры и крепёж. Актуальный ассортимент и цены смотрите в магазине салона.</p><a class="button" href="https://dom-mebeli-furnitura159.ru/index.php/ochishchenie/mebelnaya-furnitura">Открыть каталог фурнитуры</a></div>
         <div class="parts"><img src="assets/handles.webp" alt="Ручки из каталога фурнитуры" loading="lazy" width="233" height="233"><img src="assets/hinges.webp" alt="Петли из каталога фурнитуры" loading="lazy" width="233" height="233"></div>
       </div>
+    </section>
+    <section class="wrap section order" id="brief">
+      <h2>С чего начать?</h2>
+      <div><p>Пришлите фото помещения, примерные размеры и пожелания. Для кухни добавьте список техники, а для шкафа — опишите, что хотите хранить.</p><a class="button" href="mailto:dom_mebeli159@mail.ru">Написать в салон</a></div>
     </section>
   </main>
   <footer id="contacts"><div class="wrap footer-grid">
