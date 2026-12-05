@@ -16,14 +16,34 @@
     <a class="phone" href="tel:+79523319897">+7 952 331-98-97</a>
   </header>
   <main>
-    <section class="hero wrap">
-      <div>
-        <p class="eyebrow">Мебель на заказ · Пермь</p>
-        <h1>Комната<br>начинается<br><em>с вашей идеи.</em></h1>
-        <p class="lead">Кухни и корпусная мебель по вашим размерам. От дизайн-проекта до монтажа. А если нужно заменить петлю или ручку, есть отдельный каталог фурнитуры.</p>
-        <div class="actions"><a class="button" href="#catalog">Выбрать мебель</a><a href="#hardware">Найти фурнитуру</a></div>
+    <section class="workbench" id="brief" aria-labelledby="workbench-title">
+      <div class="wrap">
+        <div class="workbench-intro">
+          <div><p class="eyebrow">Мебель на заказ · Пермь</p><h1 id="workbench-title">Примерьте мебель<br>к своим <em>размерам.</em></h1></div>
+          <p class="lead">Кухни и корпусная мебель от дизайн-проекта до монтажа. Попробуйте эскиз и соберите размеры для разговора с салоном.</p>
+        </div>
+        <div class="drafting">
+          <div class="drawing" data-kind="corner">
+            <div class="drawing-head"><span>Эскиз</span><span id="drawing-name">Угловая кухня</span></div>
+            <div class="drawing-plane" aria-hidden="true">
+              <div class="structure"><div class="module"></div><div class="module"></div><div class="module"></div><div class="return-wing"></div></div>
+            </div>
+            <div class="measurement" aria-hidden="true"><span id="dimension">260 см</span></div>
+            <p class="drawing-note">Условная схема, не проект. Пропорции и комплектацию уточняет салон.</p>
+          </div>
+          <div class="brief-panel">
+            <label for="project">Что хотите заказать?</label>
+            <select id="project"><option>Угловая кухня</option><option>Прямая кухня</option><option>Шкаф-купе</option><option>Прихожая</option></select>
+            <div class="width-label"><label for="span">Ширина по основной стене</label><output id="width-value" for="span">260 см</output></div>
+            <input id="span" type="range" min="120" max="480" step="5" value="260">
+            <div class="limits" aria-hidden="true"><span>120 см</span><span>480 см</span></div>
+            <h3>Подготовьте к разговору</h3>
+            <p id="details" aria-live="polite">Длину обеих стен, высоту потолка, расположение воды и список техники.</p>
+            <a id="email" class="button" href="mailto:dom_mebeli159@mail.ru">Открыть черновик письма</a>
+            <p class="small">Демо ничего не отправляет. Приложить фото можно в своей почте.</p>
+          </div>
+        </div>
       </div>
-      <figure><img src="assets/interior.webp" alt="Иллюстрация гостиной с оригинального сайта" width="1400" height="875" fetchpriority="high"><figcaption>Иллюстрация с сайта салона</figcaption></figure>
     </section>
     <section class="wrap section" id="catalog">
       <p class="eyebrow">Мебель по размерам</p>
@@ -40,17 +60,6 @@
       <div class="wrap section hardware-grid">
         <div><p class="eyebrow">Комплектующие</p><h2>Нужна только деталь?</h2><p class="lead">Петли, ручки, направляющие, опоры и крепёж. Актуальный ассортимент и цены смотрите в магазине салона.</p><a class="button" href="https://dom-mebeli-furnitura159.ru/index.php/ochishchenie/mebelnaya-furnitura">Открыть каталог фурнитуры</a></div>
         <div class="parts"><img src="assets/handles.webp" alt="Ручки из каталога фурнитуры" loading="lazy" width="233" height="233"><img src="assets/hinges.webp" alt="Петли из каталога фурнитуры" loading="lazy" width="233" height="233"></div>
-      </div>
-    </section>
-    <section class="wrap section brief" id="brief">
-      <div><p class="eyebrow">Проект по вашим размерам</p><h2>Что обсудить с салоном?</h2><p class="lead">Выберите изделие. Покажем, какие размеры и детали пригодятся для первого разговора.</p></div>
-      <div class="brief-panel">
-        <label for="project">Что хотите заказать?</label>
-        <select id="project"><option>Угловая кухня</option><option>Прямая кухня</option><option>Шкаф-купе</option><option>Прихожая</option></select>
-        <h3>Подготовьте к разговору</h3>
-        <p id="details" aria-live="polite">Длину обеих стен, высоту потолка, расположение воды и список техники.</p>
-        <a id="email" class="button" href="mailto:dom_mebeli159@mail.ru">Открыть черновик письма</a>
-        <p class="small">Демо ничего не отправляет. Письмо можно дополнить фотографиями и размерами в своей почте.</p>
       </div>
     </section>
   </main>

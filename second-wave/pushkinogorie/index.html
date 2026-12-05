@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="ru">
 <head>
   <meta charset="utf-8">
@@ -19,33 +19,56 @@
       <span>Пушкиногорье<small>База отдыха</small></span>
     </a>
     <nav aria-label="Основное">
-      <a href="#stay">Проживание</a><a href="#walk">Прогулки</a><a href="#contacts">Как добраться</a>
+      <a href="#walk">Прогулки</a><a href="#stay">Проживание</a><a href="#contacts">Как добраться</a>
     </nav>
     <a class="button header-book" href="https://www.pgtur.ru/catalog/">Проверить даты <span aria-hidden="true">↗</span></a>
   </header>
   <main id="main">
-    <section class="hero shell" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">Псковская область · Пушкинские Горы</p>
-        <h1 id="hero-title">Отдых в<br> Пушкинских<br> <em>Горах.</em></h1>
-        <p class="intro">Номера и деревянные коттеджи в лесопарке. Отсюда можно пешком дойти до Бугрово и музея-усадьбы Михайловское.</p>
-        <a class="button solid" href="#stay">Выбрать проживание <span aria-hidden="true">↓</span></a>
+    <section class="journal shell" id="walk" aria-labelledby="hero-title">
+      <div class="journal-title">
+        <p class="eyebrow">Полевой путеводитель · Псковская область</p>
+        <h1 id="hero-title">Пушкинские <em>Горы</em></h1>
       </div>
-      <figure class="hero-image">
-        <img src="assets/hero.webp" width="1280" height="853" alt="Каменная постройка рядом с прудом и деревьями в Пушкиногорье" fetchpriority="high">
-        <figcaption><span>Пушкинские Горы</span><span>Псковская область</span></figcaption>
-      </figure>
+      <div class="spread">
+        <figure class="hero-image">
+          <img src="assets/hero.webp" width="1280" height="853" alt="Каменная постройка у воды среди деревьев в окрестностях Пушкинских Гор" fetchpriority="high">
+          <figcaption>Пушкинские Горы · окрестности базы отдыха</figcaption>
+        </figure>
+        <aside class="journal-planner" aria-labelledby="guide-title">
+          <h2 id="guide-title">Куда пойти?</h2>
+          <p class="guide-intro">Три идеи для прогулки от базы отдыха.</p>
+          <details name="itinerary" class="itinerary" open>
+            <summary>По следам Пушкина</summary>
+            <ol><li>База «Пушкиногорье»</li><li>Пушкинская деревня в Бугрово</li><li>Музей-усадьба «Михайловское»</li></ol>
+            <a href="https://pushkinland.ru/2018/inform/inform.php">Режим работы музеев <span aria-hidden="true">↗</span></a>
+          </details>
+          <details name="itinerary" class="itinerary">
+            <summary>В гости к Довлатову</summary>
+            <ol><li>База «Пушкиногорье»</li><li>Деревня Березино</li><li>Дом-музей Сергея Довлатова</li></ol>
+            <a href="https://www.pgtur.ru/company/">О доме-музее <span aria-hidden="true">↗</span></a>
+          </details>
+          <details name="itinerary" class="itinerary">
+            <summary>В Святогорский монастырь</summary>
+            <ol><li>База «Пушкиногорье»</li><li>Пушкинские Горы</li><li>Святогорский монастырь</li></ol>
+            <a href="https://www.pgtur.ru/contacts/">Схема проезда от базы <span aria-hidden="true">↗</span></a>
+          </details>
+        </aside>
+      </div>
+      <div class="journal-note">
+        <p>Тропа туриста проходит через базу: от номера или коттеджа можно сразу отправиться пешком в Бугрово, Михайловское или Березино.</p>
+        <a class="button solid" href="#stay">Выбрать ночлег <span aria-hidden="true">↓</span></a>
+      </div>
     </section>
-    <nav class="shell quick" aria-label="Виды размещения">
-      <a href="#rooms"><span>Номера</span><span aria-hidden="true">↓</span></a>
-      <a href="#cottages"><span>Коттеджи</span><span aria-hidden="true">↓</span></a>
-      <a href="https://www.pgtur.ru/catalog/kemping/"><span>Кемпинг</span><span aria-hidden="true">↗</span></a>
-    </nav>
     <section class="shell lodging" id="stay" aria-labelledby="stay-title">
       <div class="section-heading">
         <h2 id="stay-title">Где остановиться</h2>
         <p>Примеры номеров и коттеджей. Актуальные цены и наличие — <a href="https://www.pgtur.ru/catalog/">на официальном сайте <span aria-hidden="true">↗</span></a>.</p>
       </div>
+      <nav class="quick" aria-label="Виды размещения">
+        <a href="#rooms"><span>Номера</span><span aria-hidden="true">↓</span></a>
+        <a href="#cottages"><span>Коттеджи</span><span aria-hidden="true">↓</span></a>
+        <a href="https://www.pgtur.ru/catalog/kemping/"><span>Кемпинг</span><span aria-hidden="true">↗</span></a>
+      </nav>
       <div class="chapter" id="rooms">
         <h3>Номера</h3>
         <div class="cards">
@@ -85,17 +108,6 @@
           </article>
         </div>
         <a class="chapter-link" href="https://www.pgtur.ru/catalog/domiki/">Смотреть все коттеджи <span aria-hidden="true">↗</span></a>
-      </div>
-    </section>
-    <section class="walk" id="walk">
-      <div class="shell walk-grid">
-        <img src="assets/park.webp" width="1280" height="853" loading="lazy" alt="Пешеходный мост над водой в окрестностях Пушкинских Гор">
-        <div>
-          <p class="eyebrow">Пешком от базы</p>
-          <h2>По тропе<br>туриста</h2>
-          <p>Тропа проходит через территорию базы. По ней можно пойти в Бугрово, к Пушкинской деревне, и дальше в Михайловское. По тропе также можно дойти до дома-музея Сергея Довлатова.</p>
-          <a href="https://www.pgtur.ru/company/chto-posmotret/">Что посмотреть в округе <span aria-hidden="true">↗</span></a>
-        </div>
       </div>
     </section>
   </main>

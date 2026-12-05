@@ -26,16 +26,30 @@
     <section class="hero">
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <p class="label"><span></span> КАРТИНГ-ЦЕНТР · ЧЕЛЯБИНСК</p>
-          <h1>Город<br>на <em>виражах.</em></h1>
-          <p class="intro">Пять трасс для заезда с друзьями или всей семьёй. Выберите крытый картодром или прокатитесь под открытым небом.</p>
-          <a class="button" href="#tracks">Выбрать трассу <span aria-hidden="true">↘</span></a>
+          <p class="label"><span></span> КАРТИНГ · ЧЕЛЯБИНСК</p>
+          <h1>На старт<span>.</span></h1>
+          <div class="race-desk" aria-labelledby="race-title">
+            <h2 id="race-title">Где будет заезд?</h2>
+            <div class="race-switch" role="group" aria-label="Условия заезда" hidden>
+              <button type="button" data-race="indoor" aria-pressed="true">Под крышей</button>
+              <button type="button" data-race="outdoor" aria-pressed="false">На улице</button>
+            </div>
+            <div class="race-options" data-race-panel="indoor">
+              <a href="#iskra"><strong>Искра</strong><span>Шадринская, 100</span><b aria-hidden="true">↘</b></a>
+              <a href="#gorki"><strong>Горки</strong><span>ТЦ «Горки»</span><b aria-hidden="true">↘</b></a>
+            </div>
+            <div class="race-options" data-race-panel="outdoor" hidden>
+              <a href="#pushka"><strong>Пушка</strong><span>Сад им. Пушкина</span><b aria-hidden="true">↘</b></a>
+              <a href="#central"><strong>Центральная</strong><span>Парк им. Гагарина</span><b aria-hidden="true">↘</b></a>
+              <a href="#gulliver"><strong>Гулливер</strong><span>Детская · парк им. Гагарина</span><b aria-hidden="true">↘</b></a>
+            </div>
+            <a class="race-all" href="#tracks">Все пять трасс ↓</a>
+          </div>
         </div>
         <div class="hero-art">
-          <div class="road" aria-hidden="true"></div>
+          <div class="road" aria-hidden="true"><i></i></div>
           <img src="assets/hero.webp" width="1146" height="508" alt="Пилоты за рулём картов Kartex" fetchpriority="high">
         </div>
-        <div class="hero-meta">ПРОКАТ КАРТОВ <span></span> КРЫТЫЕ И ЛЕТНИЕ ТРАССЫ</div>
       </div>
     </section>
     <section class="track-section" id="tracks" aria-labelledby="track-title">
@@ -50,23 +64,23 @@
         </div>
         <p class="sr-only" id="track-status" role="status"></p>
         <div class="track-grid">
-          <article data-track="indoor">
+          <article id="iskra" data-track="indoor" tabindex="-1">
             <div class="card-image"><img src="assets/iskra.webp" width="920" height="613" alt="Карты в крытом картодроме «Искра»" loading="lazy"><span>Крытая трасса</span></div>
             <div class="card-body"><h3>«Искра»</h3><p>Шадринская, 100 · 3-й этаж</p><p>Будни 12:00–23:00<br>Выходные и праздники 11:00–23:00</p><a href="https://kartex.ru/tracks/iskra/">Цены и условия <span aria-hidden="true">↗</span><span class="sr-only">: Искра</span></a></div>
           </article>
-          <article data-track="indoor">
+          <article id="gorki" data-track="indoor" tabindex="-1">
             <div class="card-image"><img src="assets/gorki.webp" width="920" height="613" alt="Вираж и барьеры крытой трассы «Горки»" loading="lazy"><span>Крытая трасса</span></div>
             <div class="card-body"><h3>«Горки»</h3><p>ТЦ «Горки» · напротив фудкорта</p><p>Ежедневно 10:00–22:00</p><a href="https://kartex.ru/tracks/gorki/">Цены и условия <span aria-hidden="true">↗</span><span class="sr-only">: Горки</span></a></div>
           </article>
-          <article data-track="outdoor">
+          <article id="pushka" data-track="outdoor" tabindex="-1">
             <div class="card-image"><img src="assets/pushka.webp" width="920" height="613" alt="Вираж на открытой трассе «Пушка»" loading="lazy"><span>Летняя трасса</span></div>
             <div class="card-body"><h3>«Пушка»</h3><p>Городской сад им. Пушкина</p><p>Будни 14:00–20:00<br>Выходные и праздники 14:00–21:00</p><a href="https://kartex.ru/tracks/pushka/">Цены и условия <span aria-hidden="true">↗</span><span class="sr-only">: Пушка</span></a></div>
           </article>
-          <article data-track="outdoor">
+          <article id="central" data-track="outdoor" tabindex="-1">
             <div class="card-image"><img src="assets/central.webp" width="526" height="351" alt="Трасса «Центральная» в парке" loading="lazy"><span>Летняя трасса</span></div>
             <div class="card-body"><h3>«Центральная»</h3><p>Парк им. Гагарина · ориентир «Лыжная база»</p><p>Будни 14:00–20:00<br>Выходные и праздники 14:00–21:00</p><a href="https://kartex.ru/tracks/tsentralnaya/">Цены и условия <span aria-hidden="true">↗</span><span class="sr-only">: Центральная</span></a></div>
           </article>
-          <article data-track="outdoor">
+          <article id="gulliver" data-track="outdoor" tabindex="-1">
             <div class="card-image"><img src="assets/gulliver.webp" width="364" height="243" alt="Трасса «Гулливер» среди деревьев" loading="lazy"><span>Летняя · детская</span></div>
             <div class="card-body"><h3>«Гулливер»</h3><p>Парк им. Гагарина</p><p>Будни 14:00–20:00<br>Выходные и праздники 14:00–21:00</p><a href="https://kartex.ru/tracks/gulliver/">Цены и условия <span aria-hidden="true">↗</span><span class="sr-only">: Гулливер</span></a></div>
           </article>

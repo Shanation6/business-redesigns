@@ -18,17 +18,37 @@
   </header>
 
   <main id="main">
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="intro">
-        <p class="eyebrow"><span></span> Багетная мастерская в Иркутске</p>
-        <h1 id="hero-title">Искусство<br>в <em>раме.</em></h1>
-        <p>Подбираем багет для картин и вышивок, изготавливаем подрамники и натягиваем холсты.</p>
-        <a class="button" href="#contact">Запланировать визит <span aria-hidden="true">↗</span></a>
+    <section class="gallery" id="preview" aria-labelledby="gallery-title">
+      <div class="gallery-heading wrap">
+        <div>
+          <p>Багетная мастерская в Иркутске</p>
+          <h1 id="gallery-title">Примерочная рам</h1>
+        </div>
+        <a href="#contact">Запланировать визит <span aria-hidden="true">↗</span></a>
       </div>
-      <figure class="hero-photo">
-        <img src="assets/frames.webp" width="891" height="699" alt="Резные серебристые, тёмные и золотистые багетные рамы">
-        <figcaption>Багет из мастерской <span>Иркутск</span></figcaption>
-      </figure>
+      <fieldset class="workbench wrap">
+        <legend class="sr-only">Выберите оформление картины</legend>
+        <input class="sr-only" type="radio" name="profile" id="oak" checked>
+        <input class="sr-only" type="radio" name="profile" id="dark">
+        <input class="sr-only" type="radio" name="profile" id="gold">
+        <input class="sr-only" type="checkbox" id="mat">
+        <figure class="painting">
+          <div class="preview-frame">
+            <img src="assets/painting.webp" width="904" height="672" fetchpriority="high" alt="Пейзаж для примерки багетной рамы">
+          </div>
+          <figcaption><strong>Одна картина, разное настроение</strong><span>Пейзаж из галереи мастерской</span></figcaption>
+        </figure>
+        <div class="samples">
+          <div class="profile-options">
+            <span class="tool-title">Рама</span>
+            <label for="oak"><span class="sample"></span>Светлое дерево</label>
+            <label for="dark"><span class="sample"></span>Тёмное дерево</label>
+            <label for="gold"><span class="sample"></span>Золото</label>
+          </div>
+          <label for="mat" class="mat-toggle"><span></span>Паспарту</label>
+        </div>
+        <p class="note">Цвета и профили условные. Посмотреть реальные образцы можно в мастерской.</p>
+      </fieldset>
     </section>
 
     <section class="services wrap" id="services" aria-labelledby="services-title">
@@ -38,27 +58,6 @@
         <article><h3>Вышивку и мозаику</h3><p>Оформляем вышивку и работы в технике алмазной мозаики.</p></article>
         <article><h3>Картины на реставрацию</h3><p>Уточнить возможность реставрации можно по телефону.</p></article>
       </div>
-    </section>
-
-    <section class="preview" id="preview" aria-labelledby="preview-title">
-      <fieldset class="wrap">
-        <legend class="sr-only">Оттенок демонстрационной рамы</legend>
-        <div class="preview-copy">
-          <h2 id="preview-title">Примерьте раму</h2>
-          <p>Посмотрите, как оттенок рамы меняет картину. Это визуальная подсказка, а не каталог багета.</p>
-        </div>
-        <input type="radio" name="profile" id="oak" checked>
-        <input type="radio" name="profile" id="dark">
-        <input type="radio" name="profile" id="gold">
-        <div class="swatches">
-          <label for="oak">Светлое дерево</label>
-          <label for="dark">Тёмное дерево</label>
-          <label for="gold">Золото</label>
-        </div>
-        <figure class="display">
-          <div class="preview-frame"><img src="assets/painting.webp" width="400" height="199" loading="lazy" alt="Яркий городской пейзаж с синими и охристыми тонами"></div>
-        </figure>
-      </fieldset>
     </section>
 
     <section class="contact wrap" id="contact" aria-labelledby="contact-title">

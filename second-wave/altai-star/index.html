@@ -9,7 +9,7 @@
   <title>Altai Star — база отдыха на Катуни · Демо</title>
   <link rel="icon" type="image/png" href="assets/mark.png">
   <link rel="stylesheet" href="style.css">
-  <script src="filter.js" defer></script>
+  <script src="matcher.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
@@ -23,19 +23,37 @@
   </header>
   <main id="main">
     <section class="stage" aria-labelledby="hero-title">
-      <div class="shell hero">
-        <img class="hero-photo" src="assets/hero.webp" width="960" height="472" alt="Деревянные домики базы Altai Star среди сосен" fetchpriority="high">
-        <div class="hero-copy">
-          <p class="eyebrow">Горный Алтай · Чемальский район</p>
-          <h1 id="hero-title">Домики<br> у Катуни</h1>
-          <p class="summary">Живите в сосновом бору, в 50 метрах от пляжа. Выберите домик или номер с подходящими удобствами.</p>
-          <a class="book" href="#stay">Сравнить размещение <span aria-hidden="true">↓</span></a>
+      <div class="photo-stage">
+        <img class="hero-photo" src="assets/hero.webp" width="960" height="472" alt="Деревянные домики Altai Star среди сосен на берегу Катуни" fetchpriority="high">
+        <div class="shell hero-copy">
+          <p class="eyebrow">Горный Алтай · 50 м до пляжа</p>
+          <h1 id="hero-title">У самой <em>Катуни</em></h1>
+          <p class="summary">Домики и номера в сосновом бору.</p>
         </div>
       </div>
-      <div class="shell stats">
-        <div><strong>50 м</strong><span>до пляжа</span></div>
-        <div><strong>50 м</strong><span>до остановки</span></div>
-        <div><strong>15 км</strong><span>до Чемала</span></div>
+      <div class="matcher shell" hidden aria-labelledby="matcher-title">
+        <fieldset>
+          <legend id="matcher-title">Какие удобства нужны?</legend>
+          <div class="segments">
+            <label><input type="radio" name="stay" value="private" checked><span>Душ в номере</span></label>
+            <label><input type="radio" name="stay" value="partial"><span>Туалет в номере</span></label>
+            <label><input type="radio" name="stay" value="shared"><span>Можно общие</span></label>
+          </div>
+        </fieldset>
+        <div class="matcher-results" aria-live="polite">
+          <div class="match" data-match="private">
+            <a href="#usadba">Усадьба <span aria-hidden="true">↓</span></a>
+            <p>Душ и туалет в номерах № 1 и № 2.</p>
+          </div>
+          <div class="match" data-match="partial" hidden>
+            <a href="#bungalow">Бунгало, верхний этаж <span aria-hidden="true">↓</span></a>
+            <p>В номере есть туалет и раковина. Также можно выбрать Усадьбу с душем.</p>
+          </div>
+          <div class="match" data-match="shared" hidden>
+            <a href="#cottage">Коттедж <span aria-hidden="true">↓</span></a>
+            <p>Санузел на территории. У Бунгало на нижнем этаже тоже нет санузла в номере.</p>
+          </div>
+        </div>
       </div>
     </section>
     <section class="shell stays" id="stay" aria-labelledby="stay-title">
@@ -44,15 +62,8 @@
         <a href="https://www.altai-star.ru/placing.html">Все варианты на сайте базы <span aria-hidden="true">↗</span></a>
       </div>
       <p class="lead">Три варианта с разными удобствами. Коттедж и бунгало предлагаются по номерам, а не целиком.</p>
-      <div class="filters" hidden role="group" aria-label="Фильтр по удобствам">
-        <button type="button" data-filter="all" aria-pressed="true">Все варианты</button>
-        <button type="button" data-filter="private" aria-pressed="false">Душ в номере</button>
-        <button type="button" data-filter="partial" aria-pressed="false">Частичные удобства</button>
-        <button type="button" data-filter="shared" aria-pressed="false">Удобства на территории</button>
-      </div>
-      <p class="status" role="status" aria-live="polite"></p>
       <div class="cards">
-        <article class="room" data-room="private">
+        <article class="room" id="usadba">
           <img src="assets/usadba.webp" width="570" height="280" loading="lazy" alt="Усадьба Altai Star с деревянными фронтонами">
           <div class="room-copy">
             <p class="feature">Душ в номерах № 1 и № 2</p>
@@ -61,7 +72,7 @@
             <a href="https://www.altai-star.ru/placing/ysadba.html">Посмотреть номера усадьбы <span aria-hidden="true">↗</span></a>
           </div>
         </article>
-        <article class="room" data-room="partial shared">
+        <article class="room" id="bungalow">
           <img src="assets/bungalow.webp" width="1024" height="768" loading="lazy" alt="Деревянное бунгало на каменном основании">
           <div class="room-copy">
             <p class="feature">Удобства зависят от этажа</p>
@@ -70,7 +81,7 @@
             <a href="https://www.altai-star.ru/placing/byngalo.html">Сравнить этажи <span aria-hidden="true">↗</span></a>
           </div>
         </article>
-        <article class="room" data-room="shared">
+        <article class="room" id="cottage">
           <img src="assets/cottage.webp" width="960" height="472" loading="lazy" alt="Бревенчатый коттедж Altai Star">
           <div class="room-copy">
             <p class="feature">Санузел на территории</p>
@@ -91,8 +102,8 @@
         <div>
           <h2>У реки и в лесу</h2>
           <dl>
-            <div><dt>На территории</dt><dd>Две русские бани, детская площадка, беседки, мангалы и общая кухня.</dd></div>
-            <div><dt>Поблизости</dt><dd>Пляж на Катуни, гора Луковка и аквапарк.</dd></div>
+            <div><dt>На территории</dt><dd>Две русские бани, детская площадка, беседки, мангалы и общая кухня. До остановки — 50 м.</dd></div>
+            <div><dt>Поблизости</dt><dd>Пляж на Катуни, гора Луковка и аквапарк. До Чемала — 15 км.</dd></div>
           </dl>
           <a href="https://www.altai-star.ru/about.html">О базе отдыха <span aria-hidden="true">↗</span></a>
         </div>
