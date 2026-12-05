@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Демонстрационный редизайн базы отдыха Altai Star на берегу Катуни.">
+  <meta name="theme-color" content="#172821">
+  <title>Altai Star — база отдыха на Катуни · Демо</title>
+  <link rel="icon" type="image/png" href="assets/mark.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="filter.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <div class="disclosure">Независимый редизайн · Не официальный сайт</div>
+  <header class="masthead">
+    <div class="shell top">
+      <a href="#main" class="mark"><span class="star" aria-hidden="true">✦</span> ALTAI STAR</a>
+      <nav aria-label="Основное"><a href="#stay">Где жить</a><a href="#territory">На базе</a><a href="#contacts">Как доехать</a></nav>
+      <a class="book compact" href="https://www.altai-star.ru/reserve.html">Проверить даты <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="stage" aria-labelledby="hero-title">
+      <div class="shell hero">
+        <img class="hero-photo" src="assets/hero.webp" width="960" height="472" alt="Деревянные домики базы Altai Star среди сосен" fetchpriority="high">
+        <div class="hero-copy">
+          <p class="eyebrow">Горный Алтай · Чемальский район</p>
+          <h1 id="hero-title">Домики<br> у Катуни</h1>
+          <p class="summary">Живите в сосновом бору, в 50 метрах от пляжа. Выберите домик или номер с подходящими удобствами.</p>
+          <a class="book" href="#stay">Сравнить размещение <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="shell stats">
+        <div><strong>50 м</strong><span>до пляжа</span></div>
+        <div><strong>50 м</strong><span>до остановки</span></div>
+        <div><strong>15 км</strong><span>до Чемала</span></div>
+      </div>
+    </section>
+    <section class="shell stays" id="stay" aria-labelledby="stay-title">
+      <div class="section-top">
+        <h2 id="stay-title">Где жить</h2>
+        <a href="https://www.altai-star.ru/placing.html">Все варианты на сайте базы <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="lead">Три варианта с разными удобствами. Коттедж и бунгало предлагаются по номерам, а не целиком.</p>
+      <div class="filters" hidden role="group" aria-label="Фильтр по удобствам">
+        <button type="button" data-filter="all" aria-pressed="true">Все варианты</button>
+        <button type="button" data-filter="private" aria-pressed="false">Душ в номере</button>
+        <button type="button" data-filter="partial" aria-pressed="false">Частичные удобства</button>
+        <button type="button" data-filter="shared" aria-pressed="false">Удобства на территории</button>
+      </div>
+      <p class="status" role="status" aria-live="polite"></p>
+      <div class="cards">
+        <article class="room" data-room="private">
+          <img src="assets/usadba.webp" width="570" height="280" loading="lazy" alt="Усадьба Altai Star с деревянными фронтонами">
+          <div class="room-copy">
+            <p class="feature">Душ в номерах № 1 и № 2</p>
+            <h3>Усадьба</h3>
+            <p>На первом этаже — номера с отдельным входом, своим душем и кухонной зоной. У группы номеров наверху общий санузел.</p>
+            <a href="https://www.altai-star.ru/placing/ysadba.html">Посмотреть номера усадьбы <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="room" data-room="partial shared">
+          <img src="assets/bungalow.webp" width="1024" height="768" loading="lazy" alt="Деревянное бунгало на каменном основании">
+          <div class="room-copy">
+            <p class="feature">Удобства зависят от этажа</p>
+            <h3>Бунгало</h3>
+            <p>На верхнем уровне есть туалет и раковина в номере. На нижнем уровне — без санузла в номере.</p>
+            <a href="https://www.altai-star.ru/placing/byngalo.html">Сравнить этажи <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="room" data-room="shared">
+          <img src="assets/cottage.webp" width="960" height="472" loading="lazy" alt="Бревенчатый коттедж Altai Star">
+          <div class="room-copy">
+            <p class="feature">Санузел на территории</p>
+            <h3>Коттедж</h3>
+            <p>Номера в бревенчатом доме на берегу. У номеров № 1–4 есть балконы, вместимость — до четырёх гостей, в зависимости от номера.</p>
+            <a href="https://www.altai-star.ru/placing/kottedj.html">Посмотреть номера <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+      <div class="booking-note">
+        <p>Наличие, даты сезона и стоимость уточняйте на сайте базы.</p>
+        <a class="book dark" href="https://www.altai-star.ru/reserve.html">Открыть бронирование <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <section class="territory" id="territory">
+      <div class="shell river">
+        <img src="assets/katun.webp" width="554" height="416" loading="lazy" alt="Катунь, вид с территории базы отдыха">
+        <div>
+          <h2>У реки и в лесу</h2>
+          <dl>
+            <div><dt>На территории</dt><dd>Две русские бани, детская площадка, беседки, мангалы и общая кухня.</dd></div>
+            <div><dt>Поблизости</dt><dd>Пляж на Катуни, гора Луковка и аквапарк.</dd></div>
+          </dl>
+          <a href="https://www.altai-star.ru/about.html">О базе отдыха <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" id="contacts">
+    <div class="shell">
+      <div class="foot-grid">
+        <div><h2>Как доехать</h2><address>Республика Алтай, Чемальский район,<br>с. Турбаза Катунь, ул. Сосновая, 1А</address></div>
+        <div class="contacts">
+          <a href="tel:+79236634477">+7 (923) 663-44-77</a>
+          <a href="mailto:info@altai-star.ru">info@altai-star.ru</a>
+          <a href="https://www.altai-star.ru/contacts.html">Схема проезда и контакты <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footnote"><span>Неофициальное демо. Эта страница не принимает заявки.</span><a href="https://www.altai-star.ru/">Официальный сайт <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </footer>
+</body>
+</html>

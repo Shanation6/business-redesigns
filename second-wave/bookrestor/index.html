@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Неофициальная демонстрация обновлённой страницы московской мастерской реставрации книг и документов Bookrestor.">
+  <title>Bookrestor — реставрация книг | Концепт</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <div class="demo"><span>Неофициальный концепт</span> <a href="https://bookrestor.com/">Оригинальный сайт ↗</a></div>
+  <header class="site-header">
+    <div class="layout">
+      <a class="brand" href="./"><span aria-hidden="true">B<span>R</span></span>Bookrestor</a>
+      <nav aria-label="По странице"><a href="#work">Работы</a><a href="#services">Услуги</a><a href="#visit">Контакты</a></nav>
+      <a class="header-action" href="#assessment">Запросить оценку <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="opening" aria-labelledby="title">
+      <div class="layout">
+        <p class="eyebrow">Реставрационная мастерская <span></span> Москва</p>
+        <h1 id="title">Реставрация книг<br>и&nbsp;документов</h1>
+        <p class="lede">Восстанавливаем бумагу и переплёты. Для предварительной оценки подготовьте фотографии и размеры.</p>
+        <div class="hero-actions"><a class="button" href="#assessment">Что отправить для оценки <span aria-hidden="true">↗</span></a><a href="#work">Смотреть до и после ↓</a></div>
+        <figure class="hero-image">
+          <img src="assets/hero.webp" width="1000" height="667" fetchpriority="high" alt="Два старинных тома: крупный план потёртых кожаных корешков и обрезов страниц">
+          <figcaption>Из архива Bookrestor</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="work layout" id="work" aria-labelledby="work-title">
+      <div class="work-copy">
+        <p class="eyebrow">Из портфолио</p>
+        <h2 id="work-title">«Земля и люди»</h2>
+        <p>Переплёт одного и того же тома до и после реставрации. Фотографии сделаны в разное время, поэтому ракурс немного отличается.</p>
+        <a class="text-link" href="https://bookrestor.com/portfolio/zemlya-i-lyudi">Открыть полный фотоотчёт ↗</a>
+      </div>
+      <div class="compare-unit">
+        <div class="comparison">
+          <figure class="photo before"><img src="assets/before.webp" width="750" height="1000" loading="lazy" alt="Потёртый переплёт до реставрации на зелёном рабочем коврике"><figcaption>До</figcaption></figure>
+          <figure class="photo after"><img src="assets/after.webp" width="750" height="1000" loading="lazy" alt="Тот же переплёт после реставрации на светлом фоне"><figcaption>После</figcaption></figure>
+        </div>
+        <div class="control" hidden>
+          <label for="reveal">Сравнить фотографии</label>
+          <input id="reveal" type="range" min="0" max="100" value="50" aria-describedby="reveal-help">
+          <span id="reveal-help">Влево — после, вправо — до</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="services layout" id="services" aria-labelledby="services-title">
+      <h2 id="services-title">С чем работает мастерская</h2>
+      <div class="service-list">
+        <article><h3>Книги и документы</h3><p>Реставрация печатных и рукописных книг, отдельных страниц, документов, фотографий и графики.</p></article>
+        <article><h3>Переплёты</h3><p>Восстановление существующих переплётов и изготовление новых, в том числе художественных.</p></article>
+        <article><h3>Гравюры и мастер-классы</h3><p>Печать гравюр по изображению и занятия по офорту, переплёту и реставрации.</p></article>
+      </div>
+    </section>
+
+    <section class="assessment" id="assessment" aria-labelledby="assessment-title">
+      <div class="layout assessment-grid">
+        <div>
+          <h2 id="assessment-title">Что нужно для оценки</h2>
+          <ol><li>Сделайте фотографии книги и отдельно снимите повреждения.</li><li>Измерьте длину, ширину и толщину книги.</li><li>Приложите фотографии и укажите размеры в письме.</li></ol>
+          <a class="button" href="mailto:bookrestor@mail.ru?subject=%D0%9E%D1%86%D0%B5%D0%BD%D0%BA%D0%B0%20%D1%80%D0%B5%D1%81%D1%82%D0%B0%D0%B2%D1%80%D0%B0%D1%86%D0%B8%D0%B8">Открыть письмо мастеру <span aria-hidden="true">↗</span></a>
+          <p class="hint">Откроется ваша почтовая программа. С этой страницы ничего не отправляется.</p>
+        </div>
+        <figure><img src="assets/binding.webp" width="1000" height="750" loading="lazy" alt="Раскрытый том «Земля и люди» после реставрации"><figcaption>«Земля и люди» после реставрации</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="visit layout" id="visit" aria-labelledby="visit-title">
+      <h2 id="visit-title">Визит в мастерскую</h2>
+      <div><p>Москва, Щербаковская ул., 53, пом. 410<br>Метро «Семёновская»</p><p>Пн–пт 12:00–20:00. Вечером и по выходным — по предварительной записи. Перед визитом позвоните.</p></div>
+      <div><a href="tel:+79168273876">+7 916 827-38-76</a><br><a href="mailto:bookrestor@mail.ru">bookrestor@mail.ru</a><br><a class="text-link" href="https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%20%D0%A9%D0%B5%D1%80%D0%B1%D0%B0%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2053">Показать на карте ↗</a></div>
+    </section>
+  </main>
+  <footer class="layout"><span>Демонстрация редизайна. Не официальный сайт мастерской.</span><a href="https://bookrestor.com/">Фото и контакты: Bookrestor ↗</a></footer>
+</body>
+</html>

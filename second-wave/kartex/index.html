@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>KARTEX — картинг в Челябинске · концепт</title>
+  <meta name="description" content="Неофициальная концепция сайта картинг-центра KARTEX: крытые и летние трассы Челябинска.">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="filter.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <div class="demo">Неофициальный дизайн-концепт <a href="https://kartex.ru/">Официальный сайт ↗</a></div>
+  <header class="header wrap">
+    <a href="#main" class="logo" aria-label="Kartex — начало страницы"><i aria-hidden="true"></i>KARTEX</a>
+    <nav aria-label="Навигация">
+      <a href="#tracks">Трассы</a>
+      <a href="#first">Первый заезд</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="head-call" href="tel:+73512779493">+7 351 277-94-93</a>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="label"><span></span> КАРТИНГ-ЦЕНТР · ЧЕЛЯБИНСК</p>
+          <h1>Город<br>на <em>виражах.</em></h1>
+          <p class="intro">Пять трасс для заезда с друзьями или всей семьёй. Выберите крытый картодром или прокатитесь под открытым небом.</p>
+          <a class="button" href="#tracks">Выбрать трассу <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="hero-art">
+          <div class="road" aria-hidden="true"></div>
+          <img src="assets/hero.webp" width="1146" height="508" alt="Пилоты за рулём картов Kartex" fetchpriority="high">
+        </div>
+        <div class="hero-meta">ПРОКАТ КАРТОВ <span></span> КРЫТЫЕ И ЛЕТНИЕ ТРАССЫ</div>
+      </div>
+    </section>
+    <section class="track-section" id="tracks" aria-labelledby="track-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="track-title">На какую трассу?</h2>
+          <div class="filter" aria-label="Тип трассы" role="group" hidden>
+            <button type="button" data-filter="all" aria-pressed="true">Все трассы</button>
+            <button type="button" data-filter="indoor" aria-pressed="false">Крытые</button>
+            <button type="button" data-filter="outdoor" aria-pressed="false">Летние</button>
+          </div>
+        </div>
+        <p class="sr-only" id="track-status" role="status"></p>
+        <div class="track-grid">
+          <article data-track="indoor">
+            <div class="card-image"><img src="assets/iskra.webp" width="920" height="613" alt="Карты в крытом картодроме «Искра»" loading="lazy"><span>Крытая трасса</span></div>
+            <div class="card-body"><h3>«Искра»</h3><p>Шадринская, 100 · 3-й этаж</p><p>Будни 12:00–23:00<br>Выходные и праздники 11:00–23:00</p><a href="https://kartex.ru/tracks/iskra/">Цены и условия <span aria-hidden="true">↗</span><span class="sr-only">: Искра</span></a></div>
+          </article>
+          <article data-track="indoor">
+            <div class="card-image"><img src="assets/gorki.webp" width="920" height="613" alt="Вираж и барьеры крытой трассы «Горки»" loading="lazy"><span>Крытая трасса</span></div>
+            <div class="card-body"><h3>«Горки»</h3><p>ТЦ «Горки» · напротив фудкорта</p><p>Ежедневно 10:00–22:00</p><a href="https://kartex.ru/tracks/gorki/">Цены и условия <span aria-hidden="true">↗</span><span class="sr-only">: Горки</span></a></div>
+          </article>
+          <article data-track="outdoor">
+            <div class="card-image"><img src="assets/pushka.webp" width="920" height="613" alt="Вираж на открытой трассе «Пушка»" loading="lazy"><span>Летняя трасса</span></div>
+            <div class="card-body"><h3>«Пушка»</h3><p>Городской сад им. Пушкина</p><p>Будни 14:00–20:00<br>Выходные и праздники 14:00–21:00</p><a href="https://kartex.ru/tracks/pushka/">Цены и условия <span aria-hidden="true">↗</span><span class="sr-only">: Пушка</span></a></div>
+          </article>
+          <article data-track="outdoor">
+            <div class="card-image"><img src="assets/central.webp" width="526" height="351" alt="Трасса «Центральная» в парке" loading="lazy"><span>Летняя трасса</span></div>
+            <div class="card-body"><h3>«Центральная»</h3><p>Парк им. Гагарина · ориентир «Лыжная база»</p><p>Будни 14:00–20:00<br>Выходные и праздники 14:00–21:00</p><a href="https://kartex.ru/tracks/tsentralnaya/">Цены и условия <span aria-hidden="true">↗</span><span class="sr-only">: Центральная</span></a></div>
+          </article>
+          <article data-track="outdoor">
+            <div class="card-image"><img src="assets/gulliver.webp" width="364" height="243" alt="Трасса «Гулливер» среди деревьев" loading="lazy"><span>Летняя · детская</span></div>
+            <div class="card-body"><h3>«Гулливер»</h3><p>Парк им. Гагарина</p><p>Будни 14:00–20:00<br>Выходные и праздники 14:00–21:00</p><a href="https://kartex.ru/tracks/gulliver/">Цены и условия <span aria-hidden="true">↗</span><span class="sr-only">: Гулливер</span></a></div>
+          </article>
+        </div>
+        <p class="season-note">Для летних трасс показан сезонный режим. Перед выездом уточните часы, стоимость и доступность у клуба.</p>
+      </div>
+    </section>
+    <section class="first wrap" id="first">
+      <h2>Первый заезд?</h2>
+      <div>
+        <p>Сначала выберите трассу. На её официальной странице уточните стоимость и ограничения для выбранного карта. Перед выездом проверьте время по телефону клуба.</p>
+        <a href="https://kartex.ru/contacts/">Официальные контакты ↗</a>
+      </div>
+    </section>
+    <footer id="contacts">
+      <div class="wrap footer-row">
+        <div><span class="logo">KARTEX</span><p>Челябинск · ул. Шадринская, 100</p></div>
+        <address><a href="tel:+73512779493">+7 351 277-94-93</a><a href="mailto:office@kartex.ru">office@kartex.ru</a></address>
+      </div>
+      <div class="wrap footer-bottom">Неофициальный дизайн-концепт. Запись и оплата здесь не проводятся. <a href="https://kartex.ru/">Официальный сайт ↗</a></div>
+    </footer>
+  </main>
+</body>
+</html>
