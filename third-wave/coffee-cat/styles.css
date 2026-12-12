@@ -53,11 +53,11 @@ h1, h2, h3, p { margin: 0; }
   color: var(--ink);
   font-size: clamp(78px, 13.4vw, 218px);
   line-height: .82;
-  letter-spacing: -.086em;
+  letter-spacing: -.075em;
   font-weight: 900;
   white-space: nowrap;
 }
-.hero-title p { flex-shrink: 0; padding-bottom: 2px; font-size: clamp(15px, 1.55vw, 24px); font-weight: 650; line-height: 1.18; }
+.hero-title p { min-width: 0; padding-bottom: 2px; font-size: clamp(15px, 1.55vw, 24px); font-weight: 650; line-height: 1.18; }
 .hero-stage {
   display: grid;
   grid-template-columns: 1.95fr 1fr;
